@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "signature": "F65092A17F96BF660E4F0C07B2C68BC0D1B9FF3F9FF86612C72A9C3BC22AB82E",
+    "licenses": [
+        {
+            "feature": "9130_GPROMS_ENCRYPTED",
+            "count": 1
+        },
+        {
+            "feature": "9130_SIM",
+            "count": 1
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+MATLAB -r "sampling_CPM; exit"
+MATLAB -r "sampling_EA; exit"
+MATLAB -r "sampling_PMCA; exit"
+MATLAB -r "sampling_MSSR; exit"
+MATLAB -r "sampling_MSSR_LX; exit"

@@ -1,0 +1,41 @@
+
+  gPROMS (R) - Version 2021.1.5 (x64) for Microsoft Windows 10 Jan  6 2022
+general PROcess Modelling System
+
+Copyright (c) Siemens 1997-2022
+
+gPROMS is a trademark of Siemens Process Systems Engineering Limited.
+All other registered and pending trademarks mentioned in this
+software are considered the sole property of their respective
+owners. All rights reserved.
+
+This computer program is protected by copyright law and 
+international treaties. Unauthorised copying, reproduction or
+distribution of this program is a violation of applicable laws.
+
+Visit WWW at http://www.psenterprise.com/ for more information.
+E-mail support.gproms@psenterprise.com for product support.
+
+Connecting to license server.
+Requesting license for 9130_GPROMS_ENCRYPTED from server ...
+License granted by server gproms.cc.ic.ac.uk.
+
+The following processes are available:
+
+  gOMATLAB_pH
+
+Requesting license for 9130_SIM from server ...
+License granted by server gproms.cc.ic.ac.uk.
+ERROR: Cannot read data from license server system.
+     The license server system appears to be running, but is not
+    responding.  If this persists, notify the System Administrator.
+    (The license server manager (lmgrd) and vendor daemon processes
+    should be terminated and restarted.)
+    Feature:       9130_SIM
+    License path:  27006@gproms.cc.ic.ac.uk;C:\Program Files\PSE\gPROMS-core_2021.1.5.55238\licenses\*.lic;license.dat;*.lic;
+    FLEXlm Licensing error:-16,23.  System Error: 10053 ""
+Returning license for 9130_GPROMS_ENCRYPTED to server ...
+License returned to server.
+Returning license for 9130_SIM to server ...
+License returned to server.
+Disconnected from license server.
